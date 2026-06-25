@@ -1,0 +1,267 @@
+/* =========================================
+COMMON BLOG CSS
+File : css/blog1.css
+Use same for blog2.css also
+========================================= */
+
+.blog-details-hero{
+    padding:120px 0 90px;
+    background:linear-gradient(135deg,#4b0082,#8a2be2);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+}
+
+.blog-details-hero::before{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:rgba(255,255,255,0.08);
+    border-radius:50%;
+    top:-120px;
+    right:-100px;
+}
+
+.blog-details-hero-content{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+}
+
+.blog-details-hero-content span{
+    display:inline-block;
+    padding:10px 20px;
+    background:rgba(255,255,255,0.15);
+    border-radius:40px;
+    font-size:14px;
+    letter-spacing:1px;
+    margin-bottom:20px;
+}
+
+.blog-details-hero-content h1{
+    font-size:52px;
+    line-height:1.3;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.blog-details-hero-content p{
+    font-size:18px;
+    line-height:1.9;
+    color:#eee;
+}
+
+.blog-meta-line{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    align-items:center;
+    margin-top:30px;
+    font-size:15px;
+}
+
+.profile-icon{
+    font-size:30px;
+}
+
+.blog-details-section{
+    padding:90px 0;
+    background:#f8f8fc;
+}
+
+.blog-main-content{
+    background:#fff;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.06);
+}
+
+.blog-feature-image{
+    width:100%;
+    border-radius:18px;
+    margin-bottom:30px;
+}
+
+.blog-main-content h2{
+    font-size:32px;
+    margin:35px 0 20px;
+    color:#4b0082;
+}
+
+.blog-main-content p{
+    color:#555;
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+.blog-quote{
+    background:#f3e9ff;
+    border-left:5px solid blueviolet;
+    padding:30px;
+    border-radius:16px;
+    margin:35px 0;
+    font-size:22px;
+    font-style:italic;
+    color:#4b0082;
+}
+
+.reading-highlight{
+    background:#f6f1ff;
+    padding:30px;
+    border-radius:20px;
+    margin:35px 0;
+}
+
+.reading-highlight h4{
+    margin-bottom:20px;
+    color:#4b0082;
+}
+
+.reading-highlight ul{
+    padding-left:20px;
+}
+
+.reading-highlight li{
+    margin-bottom:12px;
+    color:#555;
+}
+
+.research-box{
+    margin-top:40px;
+    padding:35px;
+    background:#f7f2ff;
+    border-radius:24px;
+}
+
+.research-box h3{
+    color:#4b0082;
+    margin-bottom:15px;
+}
+
+.research-btn,
+.back-blog-btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:40px;
+    text-decoration:none;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+.research-btn{
+    background:blueviolet;
+    color:#fff;
+    margin-right:10px;
+}
+
+.back-blog-btn{
+    border:2px solid blueviolet;
+    color:blueviolet;
+}
+
+.research-btn:hover,
+.back-blog-btn:hover{
+    transform:translateY(-3px);
+}
+
+.related-sidebar{
+    background:#fff;
+    padding:30px;
+    border-radius:24px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.06);
+    margin-bottom:30px;
+}
+
+.related-sidebar h3{
+    margin-bottom:25px;
+    color:#4b0082;
+}
+
+.related-card{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+    align-items:center;
+}
+
+.related-card img{
+    width:110px;
+    border-radius:12px;
+}
+
+.related-card h4{
+    font-size:16px;
+    line-height:1.5;
+    margin-bottom:10px;
+}
+
+.related-card a{
+    color:blueviolet;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.blog-newsletter{
+    background:linear-gradient(135deg,#4b0082,#8a2be2);
+    padding:35px;
+    border-radius:24px;
+    color:#fff;
+}
+
+.blog-newsletter span{
+    display:inline-block;
+    margin-bottom:12px;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.blog-newsletter h3{
+    margin-bottom:15px;
+}
+
+.blog-newsletter p{
+    color:#eee;
+    margin-bottom:20px;
+    line-height:1.7;
+}
+
+.blog-newsletter input{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    padding:0 18px;
+    margin-bottom:15px;
+}
+
+.blog-newsletter button{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    background:#fff;
+    color:#4b0082;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.blog-newsletter button:hover{
+    transform:translateY(-3px);
+}
+
+@media(max-width:768px){
+
+    .blog-details-hero-content h1{
+        font-size:34px;
+    }
+
+    .blog-main-content{
+        padding:25px;
+    }
+
+    .blog-main-content h2{
+        font-size:26px;
+    }
+
+}

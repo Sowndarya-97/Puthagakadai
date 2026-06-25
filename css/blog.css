@@ -1,0 +1,133 @@
+:root{
+    --primary:#6a0dad;
+    --secondary:#8a2be2;
+    --light:#f8f5ff;
+    --dark:#12041f;
+    --white:#ffffff;
+    --text:#555;
+}
+
+.blog-hero{
+    padding:140px 0 100px;
+    background:linear-gradient(135deg,#2d0b52,#6a0dad);
+    color:#fff;
+    text-align:center;
+}
+
+.blog-hero-content{
+    max-width:850px;
+    margin:auto;
+}
+
+.blog-hero-content span{
+    display:inline-block;
+    padding:10px 24px;
+    background:#ffffff1c;
+    border-radius:40px;
+    margin-bottom:20px;
+}
+
+.blog-hero-content h1{
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.blog-hero-content p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.blog-list-section{
+    padding:100px 0;
+    background:var(--light);
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title span{
+    color:var(--primary);
+    font-weight:700;
+}
+
+.section-title h2{
+    margin:15px 0;
+    font-size:42px;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.blog-card{
+    background:#fff;
+    border-radius:22px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.blog-card:hover{
+    transform:translateY(-10px);
+}
+
+.blog-image{
+    overflow:hidden;
+}
+
+.blog-image img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.blog-card:hover img{
+    transform:scale(1.08);
+}
+
+.blog-content{
+    padding:30px;
+}
+
+.blog-category{
+    color:var(--primary);
+    font-weight:700;
+}
+
+.blog-content h3{
+    margin:18px 0;
+    line-height:1.5;
+}
+
+.blog-content p{
+    color:var(--text);
+    line-height:1.8;
+}
+
+.blog-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:var(--primary);
+    color:#fff;
+    text-decoration:none;
+    border-radius:40px;
+}
+
+@media(max-width:768px){
+
+    .blog-grid{
+        grid-template-columns:1fr;
+    }
+
+    .blog-hero-content h1{
+        font-size:38px;
+    }
+
+}
